@@ -175,7 +175,7 @@ is safe to run during clinic hours. Two kinds of check:
   financial key.**
 
 Invariant tests need no fixture data and get stronger as a clinic's records grow.
-73 checks on a fresh install; **125 / 125 pass against the production clinic's live data** (v55, Nov 2026).
+73 checks on a fresh install; **125 / 125 pass against the production clinic's live data** (Nov 2026).
 
 ---
 
@@ -183,7 +183,8 @@ Invariant tests need no fixture data and get stronger as a clinic's records grow
 
 | Version | Date | Highlights |
 |---|---|---|
-| **v55** | Nov 2026 | In-app error telemetry caught a silent slot-picker crash, which was fixed and verified; dead booking code removed; the clinic and resale template converged to byte-identical code |
+| **v56** | 28 Nov 2026 | Visit-form autosave and restore, patient filter chips, a likely-duplicate review card, Finance split into day and all-time views |
+| v55 | Nov 2026 | In-app error telemetry caught a silent slot-picker crash, which was fixed and verified; dead booking code removed; the clinic and resale template converged to byte-identical code |
 | v50–v51 | Nov 2026 | **Anomaly review queue** flags unbilled visits, likely duplicate patients and untagged treatment plans, each resolvable in two taps; patient-name autocomplete |
 | v48 | Oct 2026 | Treatment plans become first-class records that settle against the agreed quote |
 | v40–v46 | Oct 2026 | Recurring expenses that learn their amount; one-tap appointment reminders |
